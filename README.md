@@ -33,7 +33,7 @@ you supply — there is no calendar sync.
 post-departure job well: once someone has left, it transfers their
 issues, saved filters, dashboards and component leads, works through
 an exit checklist, and outputs an audit CSV — all Runs on Atlassian,
-zero external egress. That is execution after the event. Handover
+zero external egress. That is execution after the event. Cover
 Radar is pre-absence risk planning on the other side of the event:
 judgement *before* leave or departure, while cover can still be
 arranged, answering "what carries stall risk if this person is away,

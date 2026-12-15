@@ -1,7 +1,7 @@
 // Cover Radar — bundled one-click demo data.
 //
 // Judges may install on a blank Atlassian site with no projects or
-// issues. This dataset lets the dashboard and the Rovo Handover
+// issues. This dataset lets the dashboard and the Rovo Cover
 // Assistant run immediately, through exactly the same scoring,
 // cover-suggestion and brief code as live Jira data. Nothing is
 // written to Jira. Dates are generated relative to "now" so the
