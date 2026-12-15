@@ -1,0 +1,21 @@
+{
+  "description": "Cover Radar \u2014 context-risk detection and handover briefs for Jira (Atlassian Codegeist 2026, Business Teams + Rovo Best Agents).",
+  "engines": {
+    "node": ">=22"
+  },
+  "name": "cover-radar",
+  "private": true,
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "version": "0.1.0",
+  "dependencies": {
+    "@forge/api": "^8.6.0",
+    "@forge/bridge": "^7.5.0",
+    "@forge/react": "^12.6.1",
+    "@forge/resolver": "^2.0.2"
+  },
+  "devDependencies": {
+    "react": "^18.3.1"
+  }
+}
